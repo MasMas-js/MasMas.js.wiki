@@ -1,0 +1,1 @@
+Copyright (c) 2019-present MasMas.js owners.  All rights reserved.  
